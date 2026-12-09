@@ -1,0 +1,7 @@
+node_modules
+dist
+.test-build
+package-lock.json
+playwright-report
+test-results
+dist-demo/

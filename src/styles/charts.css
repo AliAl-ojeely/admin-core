@@ -1,0 +1,176 @@
+.chart-panel {
+  min-width: 0;
+}
+.chart-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.chart-heading h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.period-control {
+  display: inline-flex;
+  padding: 3px;
+  gap: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+.period-control button {
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
+  padding: 5px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+  min-height: 30px;
+}
+.period-control button[aria-pressed='true'] {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+  font-weight: 600;
+}
+.period-control button:hover {
+  color: var(--text);
+}
+.chart-summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.chart-summary strong {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.chart-summary span {
+  color: var(--muted);
+  font-size: 12px;
+}
+/* Chart.js requires a dedicated relatively positioned parent for responsive sizing. */
+.chart-frame {
+  position: relative;
+  min-width: 0;
+}
+.bar-frame {
+  height: 202px;
+  width: 100%;
+}
+.chart-frame canvas {
+  display: block;
+}
+.roles-visual {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  padding: 8px 0 0;
+}
+.doughnut-frame {
+  width: min(100%, 204px);
+  height: 204px;
+}
+.doughnut-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+.doughnut-center strong {
+  font-size: 32px;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.doughnut-center span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.empty-ring {
+  position: absolute;
+  inset: 5px;
+  border: 24px solid var(--border);
+  border-radius: 50%;
+}
+.chart-legend {
+  width: min(100%, 310px);
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.chart-legend > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+.chart-legend dt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.chart-legend dd {
+  margin: 0;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.chart-legend dd span {
+  font-weight: 400;
+  color: var(--muted);
+}
+.chart-swatch {
+  background: var(--accent);
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+.secondary-swatch {
+  background: var(--chart-secondary);
+}
+.chart-data {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.chart-data summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.chart-data summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.chart-data-scroll {
+  max-height: 220px;
+  overflow: auto;
+  margin-top: 10px;
+}
+.chart-data-scroll table {
+  min-width: 0;
+}
+.chart-data-scroll th,
+.chart-data-scroll td {
+  padding: 7px 10px;
+  font-size: 12px;
+}
+@media (max-width: 800px) {
+  .bar-frame {
+    height: 190px;
+  }
+  .doughnut-frame {
+    height: 184px;
+    width: min(100%, 184px);
+  }
+}

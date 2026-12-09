@@ -1,0 +1,10 @@
+.module-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.module-panel-heading h2 {
+  min-width: 0;
+}

@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# AdminCore
+.env
+.env.*
+!.env.example
+.test-build/
+playwright-report/
+test-results/
+dist-demo/
