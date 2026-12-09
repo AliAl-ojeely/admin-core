@@ -121,4 +121,4 @@ This is a frontend starter kit, not a complete backend or production authenticat
 
 See [security](SECURITY.md), [contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [roadmap](ROADMAP.md).
 
-**Licensing is pending maintainer approval.** No new license is granted by this release preparation. Confirm ownership of the active source, legacy history and assets, and choose an explicit license before making the project available as a reusable public template.
+AdminCore is licensed under the [MIT License](LICENSE).

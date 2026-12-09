@@ -7,4 +7,4 @@ npm run format
 npm run release:verify
 ```
 
-Install the Playwright browsers first if needed (`npx playwright install chromium firefox webkit`). Add tests for behavioral changes. Review diffs, keep generated builds and test results out of Git, and use fictional sample data only. If changing dependencies, review the lockfile and advisories. License and contribution terms must be approved by the maintainer before accepting public contributions.
+Install the Playwright browsers first if needed (`npx playwright install chromium firefox webkit`). Add tests for behavioral changes. Review diffs, keep generated builds and test results out of Git, and use fictional sample data only. If changing dependencies, review the lockfile and advisories. Contributions are accepted under the project's MIT License.
