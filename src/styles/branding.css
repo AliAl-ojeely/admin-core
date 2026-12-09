@@ -1,0 +1,100 @@
+/* Accent variables are applied by BrandingProvider from a validated palette. */
+.brand-mark {
+  background: var(--brand-bg, #5145cd);
+}
+.brand-mark.brand-image {
+  background: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.brand-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.brand-initials {
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 750;
+}
+.brand-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  border-radius: 9px;
+  min-width: 0;
+  margin-bottom: 18px;
+}
+.brand-preview strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.accent-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.accent-heading h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.accent-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 106px), 1fr));
+  gap: 8px;
+}
+.accent-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 7px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--surface-alt);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.accent-option.selected {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+.accent-sample {
+  display: grid;
+  place-items: center;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  font-size: 16px;
+}
+.login-controls {
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .accent-option {
+    transition:
+      background-color var(--motion-fast) ease,
+      border-color var(--motion-fast) ease,
+      color var(--motion-fast) ease,
+      transform var(--motion-fast) var(--motion-press);
+  }
+  .accent-option:active {
+    transform: scale(0.97);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .accent-option:hover {
+      border-color: var(--accent);
+    }
+  }
+}
