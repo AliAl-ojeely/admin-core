@@ -31,7 +31,7 @@ To run the isolated public demo locally:
 npm run dev:public-demo
 ```
 
-It uses fictional data, defaults to English and Pitch Black, and enables all built-in modules subject to demo permissions. It does not use your local REST configuration. The static deployment is prepared, but no public URL is claimed until deployment is verified.
+It uses fictional data, defaults to English and Pitch Black, and enables all built-in modules subject to demo permissions. It does not use your local REST configuration. Try the [Live Demo](https://alial-ojeely.github.io/admin-core/).
 
 ## Configuration
 
